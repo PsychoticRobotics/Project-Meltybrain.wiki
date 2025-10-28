@@ -2,7 +2,7 @@
 
 * Learn how the bot works
 
-* Join these:
+Join these:
 * [GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)
 * Discords: 
 * [Roboclub](no link at the moment since this repository is public, will put a link once people need verification to get in the server)
