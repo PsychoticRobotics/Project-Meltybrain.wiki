@@ -1,15 +1,17 @@
-New member / first meeting stuff:
+### New member / first meeting stuff:
 
-How the bot works
-Join:
-[GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)
-Discords: 
-[Roboclub](https://discord.gg/PdJXPBcq) 
-[CMCR](https://discord.gg/cwhpAPWt)
-[NHRL](https://discord.gg/YQnjsfvU)
-[Hockey Pucks of Death (this one is not a permanent invite so the link is probably out of date)](https://discord.gg/bbWmDaqX)
-[Spreadsheet](https://docs.google.com/spreadsheets/d/1xLJ_TbY2qqWF6fmxQOW1AdnwHkUusMQ-My_9CNI74uQ/edit?gid=1918559095#gid=1918559095)
-[This Google Doc](https://docs.google.com/document/d/1oxFsUxgmySjFBrzFvJI_5xJDBZzzPBbjQPFYIjJTw8M/edit?tab=t.0)
+* Learn how the bot works
+
+* Join these:
+* [GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)
+* Discords: 
+* [Roboclub](no link at the moment since this repository is public, will put a link once people need verification to get in the server)
+* [CMCR](no link at the moment since this repository is public, will put a link once people need verification to get in the server)
+* [NHRL](https://discord.gg/YQnjsfvU)
+* [Hockey Pucks of Death (this one is not a permanent invite so the link is probably out of date)](https://discord.gg/bbWmDaqX)
+* Spreadsheet (no link at the moment since this repository is public)
+* This Google Doc (no link at the moment since this repository is public)
+
 Plans for this year
 Two bots
 Come back with ideas
