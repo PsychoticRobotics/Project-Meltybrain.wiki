@@ -18,7 +18,7 @@ _Description coming soon_
 ## Screws, Nuts, and Bolts
 _Description coming soon_
 
-# Main Electronics:
+# Main Electronics
 
 ## Motors
 There are two types of DC (direct current) motors: brushed and brushless. Brushed motors are cheap but provide much less power for their weight. Brushless motors are more expensive but provide much more power for their weight. Drone motors are the most power dense at the size we need. 
@@ -35,7 +35,7 @@ Electronic speed controllers control how fast the motors go, with inputs from th
 
 The receiver receives the radio signal from the transmitter (the RC controller) through the antenna, and communicates to the microcontroller how fast to rotate the robot and in what direction to translate.
 
-# The "Brain":
+# The "Brain"
 
 ## Microcontroller
 
@@ -56,5 +56,4 @@ _Coming soon_
 ## Wire
 _Coming soon_ but this one will probably just be what gauge wires we use. I don't think I have to explain what wire does.
 
-## 
-
+## Am I missing anything else??
