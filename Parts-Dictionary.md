@@ -1,8 +1,8 @@
-Parts Dictionary:
+# Parts Dictionary
 
-Motors:
+## Motors:
 
-We use two brushless drone motors, one per wheel. Currently we run the [Emax ECO II 2807](https://emax-usa.com/products/eco-ii-2807-brushless-motor-1300kv-1500kv-1700kv), 1300KV.
+> We use two brushless drone motors, one per wheel. Currently we run the [Emax ECO II 2807](https://emax-usa.com/products/eco-ii-2807-brushless-motor-1300kv-1500kv-1700kv), 1300KV.
 
 There are two types of DC (direct current) motors: brushed and brushless.
 Brushed motors are cheap but provide much less power for their weight.
