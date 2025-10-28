@@ -21,9 +21,9 @@ Plans for this year
 * Software stuff
 
 **Fun meltybrain (or tangentially-related) videos:**
-[Project Liftoff AI Video](https://www.youtube.com/watch?v=Mr1YULNlAnE)
-[Deep Melt Autonomous Demo](https://www.youtube.com/shorts/s5MBdRCK_0U)
-[Bloodsport Telemetry Example](https://youtu.be/Dapd9qcn088?feature=shared)
+* [Project Liftoff AI Video](https://www.youtube.com/watch?v=Mr1YULNlAnE)
+* [Deep Melt Autonomous Demo](https://www.youtube.com/shorts/s5MBdRCK_0U)
+* [Bloodsport Telemetry Example](https://youtu.be/Dapd9qcn088?feature=shared)
 
 Parts Dictionary:
 
