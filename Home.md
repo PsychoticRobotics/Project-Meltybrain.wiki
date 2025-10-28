@@ -2,7 +2,11 @@ New member / first meeting stuff:
 How the bot works
 Join:
 [GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)
-Discords: [Roboclub](https://discord.gg/PdJXPBcq), [CMCR](https://discord.gg/cwhpAPWt), [NHRL](https://discord.gg/YQnjsfvU), [Hockey Pucks of Death](https://discord.gg/bbWmDaqX)
+Discords: 
+[Roboclub](https://discord.gg/PdJXPBcq) 
+[CMCR](https://discord.gg/cwhpAPWt)
+[NHRL](https://discord.gg/YQnjsfvU)
+[Hockey Pucks of Death (this one is not a permanent invite so the link is probably out of date)](https://discord.gg/bbWmDaqX)
 [Spreadsheet](https://docs.google.com/spreadsheets/d/1xLJ_TbY2qqWF6fmxQOW1AdnwHkUusMQ-My_9CNI74uQ/edit?gid=1918559095#gid=1918559095)
 [This Google Doc](https://docs.google.com/document/d/1oxFsUxgmySjFBrzFvJI_5xJDBZzzPBbjQPFYIjJTw8M/edit?tab=t.0)
 Plans for this year
