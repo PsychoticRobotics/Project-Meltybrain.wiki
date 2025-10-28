@@ -1,4 +1,5 @@
 New member / first meeting stuff:
+
 How the bot works
 Join:
 [GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)
