@@ -3,7 +3,7 @@
 * Learn how the bot works
 
 Join these:
-* [GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)\
+* [GitHub](https://github.com/PsychoticRobotics/Project-Meltybrain/tree/main)
 * Discords: 
 * [Roboclub](no link at the moment since this repository is public, will put a link once people need verification to get in the server)
 * [CMCR](no link at the moment since this repository is public, will put a link once people need verification to get in the server)
@@ -13,14 +13,14 @@ Join these:
 * This Google Doc (no link at the moment since this repository is public)
 
 Plans for this year
-Two bots
-Come back with ideas
-Bot name
-Mechanical stuff
-Electrical stuff
-Software stuff
+* Two bots
+* Come back with ideas
+* Bot name
+* Mechanical stuff
+* Electrical stuff
+* Software stuff
 
-Fun meltybrain (or tangentially-related) videos:
+**Fun meltybrain (or tangentially-related) videos:**
 [Project Liftoff AI Video](https://www.youtube.com/watch?v=Mr1YULNlAnE)
 [Deep Melt Autonomous Demo](https://www.youtube.com/shorts/s5MBdRCK_0U)
 [Bloodsport Telemetry Example](https://youtu.be/Dapd9qcn088?feature=shared)
@@ -188,14 +188,14 @@ Once everything is finished…
 
 
 Software / Physics
-Filtering the data as well as possible
-Kalman Filters?
-Code
-Python simulation?
-Input: Graph for each of the wheel speeds
-Output: How the bot moves, diagram, vectors, position graph.
-Greater simulation for where everything is.
-How fast should each wheel move at each point in the robot’s rotation?
+* Filtering the data as well as possible
+* Kalman Filters?
+* Code
+* Python simulation?
+* Input: Graph for each of the wheel speeds
+* Output: How the bot moves, diagram, vectors, position graph.
+* Greater simulation for where everything is.
+* How fast should each wheel move at each point in the robot’s rotation?
 
 Everything boils down to filtering the data as well as possible and making the robot translate as fast as possible.
 
